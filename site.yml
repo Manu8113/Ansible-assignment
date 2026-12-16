@@ -1,0 +1,21 @@
+---
+- name: Configure Ubuntu Worker Nodes
+  hosts: webservers
+  become: yes
+  gather_facts: yes
+
+  roles:
+    - role: common
+      tags: common
+
+    - role: nginx
+      tags: nginx
+
+    - role: java
+      tags: java
+
+    - role: git
+      tags: git
+
+    - role: users
+      tags: users

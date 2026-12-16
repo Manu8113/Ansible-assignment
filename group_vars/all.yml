@@ -1,0 +1,17 @@
+---
+utility_packages:
+  - curl
+  - wget
+  - unzip
+  - tree
+  - htop
+
+java_package: openjdk-17-jdk
+
+application_users:
+  - appuser1
+  - appuser2
+  - appuser3
+
+nginx_service: nginx
+web_root: /var/www/html

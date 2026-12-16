@@ -1,0 +1,11 @@
+---
+- name: Install Java 17
+  apt:
+    name: "{{ java_package }}"
+    state: present
+    update_cache: yes
+
+- name: Verify Java installation
+  command: java -version
+  register: java_version
+  changed_when: false

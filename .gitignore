@@ -1,0 +1,5 @@
+*.pem
+*.key
+*.ppk
+.vault_pass
+credentials

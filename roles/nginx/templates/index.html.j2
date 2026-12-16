@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ansible Assignment 01</title>
+</head>
+<body>
+
+<h1>Welcome to Ansible Automation</h1>
+
+<h2>Server Information</h2>
+
+<p>Hostname: {{ ansible_hostname }}</p>
+
+<p>IP Address: {{ ansible_default_ipv4.address }}</p>
+
+<p>Operating System: {{ ansible_distribution }}</p>
+
+<p>OS Version: {{ ansible_distribution_version }}</p>
+
+<p>Architecture: {{ ansible_architecture }}</p>
+
+<p>CPU Count: {{ ansible_processor_vcpus }}</p>
+
+<h3>Managed by Ansible</h3>
+
+</body>
+</html>
